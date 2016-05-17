@@ -18,7 +18,7 @@ _Get the date for the same day as today but 3 weeks from now_
 
 _Get the date / time for exactly 1 hour and 15 minutes from right now_
 
-    Calendar myDate = CalendarFactory.today("+1hour +15min");
+    Calendar myDate = CalendarFactory.now("+1hour +15min");
 
 _Get a Calendar instance for the very end of last month_
 

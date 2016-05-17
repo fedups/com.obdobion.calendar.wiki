@@ -1,5 +1,7 @@
 The calendar project has facilities to create a Java Calendar instance by manipulating a base date.  Everything in this package is accessible via the CalendarFactory class.  
 
+[[Calendar methods]], [[Date modifications]], [[Date formatting]] document what is possible using CalendarFactory.
+
 ##### Here are a few examples:
 
 _Get a date and time stamp for right now_
@@ -31,5 +33,3 @@ _Get the end of the month based on a date from a database_
 _Simple conversion of a JSON date without any modifications_
 
     Calendar myDate = CalendarFactory.modify("2016-05-17T13:01:52.012-0500");
-
-[[Calendar methods]], [[Date modifications]], [[Date formatting]] document what is possible using CalendarFactory.

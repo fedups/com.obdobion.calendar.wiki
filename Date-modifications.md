@@ -15,7 +15,7 @@ No spaces are allowed with a format.  And at least one space must be inserted be
 (ex: `+1day =eday`).
 
 
-##### Directions
+##### Direction
 
 ###### `+` - add
 

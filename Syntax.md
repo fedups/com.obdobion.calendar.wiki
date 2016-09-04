@@ -14,13 +14,13 @@ No spaces are allowed within a format.  And at least one space must be inserted 
   *   [`-` minus](#minus)
   *   [`=` at](#at)
   *   [`>` greater](#greater)
-  *   [`>=` greater or equal](#greaterOrEqual)
+  *   [`>=` greater or equal](#greaterorequal)
   *   [`<` less](#less)
-  *   [`<=` less or equal](#lessOrEqual)
+  *   [`<=` less or equal](#lessorequal)
 *  [Qty](#qty)
-  *   [an `integer`](#intQty)
-  *   [`B` beginning of](#beginningOf)
-  *   [`E` ending of](#endingOf)
+  *   [an `integer`](#intqty)
+  *   [`B` beginning of](#beginningof)
+  *   [`E` ending of](#endingof)
 *  [Unit](#unit)
   *   [`year`](#year)
   *   [`month`](#month)
@@ -37,13 +37,13 @@ No spaces are allowed within a format.  And at least one space must be inserted 
 <h3 id="minus">Minus</h3>
 <h3 id="at">At</h3>
 <h3 id="greater">Greater</h3>
-<h3 id="greaterOrEqual">Greater or equal</h3>
+<h3 id="greaterorequal">Greater or equal</h3>
 <h3 id="less">Less</h3>
-<h3 id="lessOrEqual">less or Equal</h3>
+<h3 id="lessorequal">less or Equal</h3>
 <h2 id="qty">Qty</h2>
-<h3 id="intQty">Integer</h3>
-<h3 id="beginningOf">Beginning Of</h3>
-<h3 id="endingOf">Ending Of</h3>
+<h3 id="intqty">Integer</h3>
+<h3 id="beginningof">Beginning Of</h3>
+<h3 id="endingof">Ending Of</h3>
 <h2 id="unit">Unit</h2>
 <h3 id="year">Year</h3>
 <h3 id="month">Month</h3>

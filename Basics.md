@@ -1,73 +1,35 @@
-The CalendarFactory applies a list of modification instructions to a base date and returns a Calendar instance.  Each modification is processed in the order it is given.  Each modification instruction follows a strict format.  There is no reasonable limit to the number of modification instructions that can be applied in a single call to the CalendarFactory.
+The calendar project has facilities to create a Java Calendar instance by manipulating a base date.  Everything in this package is accessible via the CalendarFactory class.  
 
-##### Format
+[[Calendar methods]], [[Date modifications]], [[Date formatting]] document what is possible using CalendarFactory.
 
-`<direction><quantity><unit>`
+##### Here are a few examples:
 
-`<direction>` can be `+`, `-`, or `=`.  And the lesser used directions of `>`, `>=`, `<` and `<=`.
+_Get a date and time stamp for right now_
 
-`<qty>` will be any integer value or the single character of `E` or `B`.
+    Calendar myDate = CalendarFactory.now();
 
-`<unit>` can be one of these `year`, `month`, `weekofyear`, `weekofmonth`, `day`, `dayofweek`, `hour`, `minute`, `second` or `millisecond`.
+_Get a date for today with the time part set at 0_
 
-No spaces are allowed with a format.  And at least one space must be inserted between formats if more than one is used
+    Calendar myDate = CalendarFactory.today();
 
-(ex: `+1day =eday`).
+_Get the date for the same day as today but 3 weeks from now_
 
+    Calendar myDate = CalendarFactory.today("+3w");
 
-##### Direction
+_Get the date / time for exactly 1 hour and 15 minutes from right now_
 
-###### `+` - add
+    Calendar myDate = CalendarFactory.now("+1hour +15min");
 
-###### `-` - subtract
+_Get a Calendar instance for the very end of last month_
 
-###### `=` - exact 
+    Calendar myDate = CalendarFactory.today("=bmonth -1month =emonth");
 
-###### `>` - next
+##### The CalendarFactory can also operate on other data types.
 
-###### `>=` - next or this
+_Get the end of the month based on a date from a database_
 
-###### `<` - previous
+    Calendar myDate = CalendarFactory.modify(myDatabaseDate, "=emonth");
 
-###### `<=` - previous or this
+_Simple conversion of a JSON date without any modifications_
 
-##### Quantity
-
-###### `<integer>`
-
-###### `B`
-
-###### `E`
-
-##### Unit
-
-###### `year`
-
-###### `month`
-
-###### `weekofyear`
-
-(B and E work on the current week)
-
-###### `weekofmonth`
-
-(B and E work on the current week) 
-
-###### `day`
-
-###### `dayofweek`
-
-(B and E work on the current week, = is current week, - is previous week, and + is next week. Sunday is the first day of the week.) 
-
-###### `hour`
-
-###### `minute`
-
-###### `second`
-
-###### `millisecond` (a.k.a.: `ms`)
-
-###### `time`
-
-This is a special case unit that only allows 2 uses: `=BTime` and `=ETime` giving 0:0:0.0 and 23:59:59.999 respectively.
-
+    Calendar myDate = CalendarFactory.modify("2016-05-17T13:01:52.012-0500");

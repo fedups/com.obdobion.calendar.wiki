@@ -70,8 +70,16 @@ Code = `<=`.
 <h2 name="qty">Qty</h2>
 
 <h3 name="intqty">Integer</h3>
+
+Code = `any positive integer`
+
 <h3 name="beginningof">Beginning Of</h3>
+
+Code = `B`
+
 <h3 name="endingof">Ending Of</h3>
+
+Code = `E`
 
 <h2 name="unit">Unit</h2>
 

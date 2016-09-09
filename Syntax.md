@@ -39,17 +39,58 @@ The "direction" part of a modification pertains to the action of the command  Th
 
 <h3 name="plus">Plus</h3>
 
-Code = `+`.
-This will increase the date by the quantity.  The units that can be changed with `+`
+Code = `+`.  
+"Plus" will increase the date unit by the quantity. 
+
+<h4>Valid Quantity</h4>
+* [integer](*intqty)
+
+<h4>Valid Units</h4>
+* [year](#year)
+* [month](#month)
+* [day](#day)
+* [hour](#hour)
+* [minute](#minute)
+* [second](#second)
+* [nanosecond](#nanosecond)
 
 <h3 name="minus">Minus</h3>
 
-Code = `-`.
+Code = `-`.  
+"Minus" will decrease the date unit by the quantity. 
 
+<h4>Valid Quantity</h4>
+* [integer](*intqty)
+
+<h4>Valid Units</h4>
+* [year](#year)
+* [month](#month)
+* [day](#day)
+* [hour](#hour)
+* [minute](#minute)
+* [second](#second)
+* [nanosecond](#nanosecond)
 
 <h3 name="at">At</h3>
 
-Code = `=`.
+Code = `=`.  
+"At" will set an absolute value for the date unit to be the quantity. 
+
+<h4>Valid Quantity</h4>
+* [integer](*intqty)
+* [B](*beginningof)
+* [E](*endingof)
+
+<h4>Valid Units</h4>
+* [year](#year)
+* [month](#month)
+* [day](#day)
+* [day of week](#dayOfWeek)
+* [hour](#hour)
+* [minute](#minute)
+* [second](#second)
+* [nanosecond](#nanosecond)
+* [time](#time)  Only valid if the quantity = B or E.
 
 <h3 name="greater">Greater</h3>
 

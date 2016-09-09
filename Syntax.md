@@ -10,13 +10,15 @@ No spaces are allowed within a format.  And at least one space must be inserted 
 
 <h2>List of all Modifications</h2>
 *  [Direction](#dir)
-  *   [`+` plus](#plus)
-  *   [`-` minus](#minus)
-  *   [`=` at](#at)
-  *   [`>` greater](#greater)
-  *   [`>=` greater or equal](#greaterorequal)
-  *   [`<` less](#less)
-  *   [`<=` less or equal](#lessorequal)
+  *   Absolute Directions
+      *   [`+` plus](#plus)
+      *   [`-` minus](#minus)
+      *   [`=` at](#at)
+  *  [Relative Directions](#relative)
+      *   [`>` greater](#greater)
+      *   [`>=` greater or equal](#greaterorequal)
+      *   [`<` less](#less)
+      *   [`<=` less or equal](#lessorequal)
 *  [Qty](#qty)
   *   [an `integer`](#intqty)
   *   [`B` beginning of](#beginningof)
@@ -92,19 +94,23 @@ Code = `=`.
 * [nanosecond](#nanosecond)
 * [time](#time)  Only valid if the quantity = B or E.
 
-<h3 name="greater">Greater</h3>
+<h3 name="relative">Relative Directions</h3>
+
+A relative direction is similar to `=` in that it targets a specific date unit with a specific quatity.  However, in the case of the time units it sets all finer units to low values (zero or 1) or high values depending on the direction.
+
+<h4 name="greater">Greater</h4>
 
 Code = `>`.
 
-<h3 name="greaterorequal">Greater or equal</h3>
+<h4 name="greaterorequal">Greater or equal</h4>
 
 Code = `>=`.
 
-<h3 name="less">Less</h3>
+<h4 name="less">Less</h4>
 
 Code = `<`.
 
-<h3 name="lessorequal">less or Equal</h3>
+<h4 name="lessorequal">less or Equal</h4>
 
 Code = `<=`.
 
